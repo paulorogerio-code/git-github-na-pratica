@@ -1,13 +1,5 @@
-# Pull Request
+# Pull request
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Pull request não é só um botão para entregar código. É o momento de outra pessoa ler, perguntar e apontar problema antes de aquilo entrar no projeto.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Ao revisar, seja específico. “Ficou ruim” não ajuda. “Esta função aceita nota negativa; talvez precise validar” ajuda.
