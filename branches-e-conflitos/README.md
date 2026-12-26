@@ -1,13 +1,5 @@
-# Branches E Conflitos
+# Branches e conflitos
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Conflito no Git assusta porque a tela fica cheia de marcações. Na prática, ele só está dizendo: duas pessoas mexeram no mesmo trecho e alguém precisa decidir o que fica.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Nesta atividade, provoque um conflito pequeno de propósito. Resolver um conflito controlado em aula é bem melhor do que encontrar o primeiro num trabalho valendo nota.
