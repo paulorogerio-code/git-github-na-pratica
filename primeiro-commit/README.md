@@ -1,13 +1,5 @@
-# Primeiro Commit
+# Primeiro commit
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+O primeiro commit não precisa ser importante. Precisa existir.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Crie um arquivo, escreva duas linhas sobre o que você está aprendendo, faça `git add`, depois `git commit` com uma mensagem que outra pessoa entenda. “Alterações” não explica nada. “Adiciona página inicial do projeto” explica.
