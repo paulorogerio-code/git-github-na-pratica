@@ -1,20 +1,12 @@
 # Git e GitHub na prática
 
-Roteiros e laboratórios de versionamento para alunos.
+Vou trabalhar versionamento com turmas do terceiro ano. Antes de falar de branch e pull request, o aluno precisa perder o medo de errar e entender que o Git guarda o histórico do trabalho dele.
 
-## Para quem é
-Alunos do ensino médio técnico em Desenvolvimento de Sistemas e professores que querem material em português.
+A sequência que estou preparando é:
 
-## Como usar em aula
-1. Comece pelo conceito em linguagem simples.
-2. Mostre um exemplo pequeno funcionando.
-3. Peça uma alteração guiada.
-4. Feche com desafio e explicação do aluno.
+1. criar o repositório e fazer o primeiro commit;
+2. trabalhar em branch;
+3. provocar um conflito simples e resolver;
+4. abrir pull request e revisar o código de um colega.
 
-## Trilhas iniciais
-- `primeiro-commit/`
-- `branches-e-conflitos/`
-- `pull-request/`
-
-## Critério de qualidade
-Código testado, README claro, sem dados pessoais de alunos e sem promessas exageradas.
+Não pretendo transformar ninguém em especialista em Git numa aula. Se o aluno sair sabendo registrar o que fez, voltar atrás quando necessário e colaborar sem apagar o trabalho do outro, já avançamos bastante.
